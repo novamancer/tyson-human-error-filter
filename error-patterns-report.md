@@ -1,8 +1,8 @@
 # Amelia Human Error Patterns — combined report Dec 21, 2026
-Sources: Myriad main chat (3,639 typed, 484 voice utterances, Nov 18-Dec 21), Claude Come on, Pal! partial (~60 typed/20 spoken), Claude Moleving In (~390 typed 6,000 words / ~230 spoken 16,000 words, pasted reviews excluded, modality guessed except voice call).
+Sources: Myriad main chat (3,639 typed, 484 voice utterances, Nov 18-Dec 21), Come on, Pal! partial (~60 typed/20 spoken), Moleving In (~390 typed 6,000 words / ~230 spoken 16,000 words, pasted reviews excluded, modality guessed except voice call).
 
 ## Headline
-Typed errors corrupt the letters; verbal errors corrupt the words. Typos almost never change meaning or what the AI does. Meaning-changing risks: voice-to-text real-word swaps, unclear references, buried final decisions.
+Typed errors corrupt the letters; verbal errors corrupt the words. Typos almost never change meaning or the outcome. Meaning-changing risks: voice-to-text real-word swaps, unclear references, buried final decisions.
 
 ## Typed, most common first
 1. Punctuation/caps optional: 86% no terminal punctuation, 46% lowercase start, 8% lowercase i. No trouble caused.
