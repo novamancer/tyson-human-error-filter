@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Tyson — Human Error Filter","version":"0.1.0","description":"Chibi fireman Tyson hoses typos clean before you hit send.","permissions":["storage"],"content_scripts":[{"matches":["<all_urls>"],"js":["content.js"],"css":["tyson.css"],"run_at":"document_idle"}]}

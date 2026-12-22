@@ -1,0 +1,12 @@
+#tyson-toggle{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:2147483647;background:#b91c1c;color:#fff;border:2px solid #fbbf24;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+#tyson{position:fixed;right:10px;top:-90px;z-index:2147483646;text-align:center;pointer-events:none;transition:none}
+#tyson.slide{animation:tyson-slide 1.6s ease-in-out}
+#tyson-body{font-size:64px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+#tyson-bubble{background:#fff;color:#111;border:2px solid #b91c1c;border-radius:14px;padding:6px 10px;font-size:13px;font-weight:600;max-width:190px;opacity:0;transition:opacity .3s;margin-bottom:4px}
+@keyframes tyson-slide{0%{top:-90px}35%{top:38%}55%{top:38%;transform:rotate(-4deg)}75%{top:38%;transform:rotate(4deg)}100%{top:-90px}}
+#tyson-pole{position:fixed;right:26px;top:0;bottom:0;width:10px;background:linear-gradient(90deg,#b45309,#fbbf24,#fde68a,#f59e0b);border-radius:6px;z-index:2147483645;box-shadow:0 0 12px rgba(251,191,36,.55)}
+#tyson{right:2px}
+#tyson.slide{animation:tyson-spin-slide 2.2s ease-in-out}
+@keyframes tyson-spin-slide{0%{top:-90px;transform:rotate(0)}30%{top:var(--tyson-y,38%);transform:rotate(360deg)}50%{top:var(--tyson-y,38%);transform:rotate(345deg)}70%{top:var(--tyson-y,38%);transform:rotate(375deg)}100%{top:-90px;transform:rotate(720deg)}}
+.tyson-spray{position:fixed;z-index:2147483644;pointer-events:none;background:radial-gradient(circle,rgba(125,211,252,.55),rgba(59,130,246,.25) 60%,transparent 75%);border-radius:18px;animation:tyson-spray .9s ease-out forwards}
+@keyframes tyson-spray{0%{opacity:0;transform:scale(.92)}30%{opacity:1}100%{opacity:0;transform:scale(1.04)}}
